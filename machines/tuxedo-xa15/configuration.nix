@@ -99,7 +99,6 @@ in
     opencode # Open Source AI Agent.
     php
     php.packages.composer
-    pomodoro-gtk
     postgresql
 
     # Drivers and Firmware.
