@@ -324,11 +324,14 @@ let
           hash = "sha256-PROZ071IdZQhSndBZN89YS2oHLl34FbiqZ6lDbYZC3g=";
         };
         build-system = [ pySelf.setuptools ];
-        # Every dependency is pinned upstream, bs4 and PyMuPDFb are dummy packages.
+        # Every dependency is pinned upstream, bs4 and PyMuPDFb are dummy packages
+        # and sgmllib3k is only needed by old feedparser, which now uses
+        # feedparser-sgmllib.
         pythonRelaxDeps = true;
         pythonRemoveDeps = [
           "bs4"
           "PyMuPDFb"
+          "sgmllib3k"
         ];
         dependencies = with pySelf; [
           aiohttp
@@ -346,7 +349,6 @@ let
           pyperclip
           requests
           retrying
-          sgmllib3k
           w3lib
         ];
         pythonImportsCheck = [ "papers_dl" ];
