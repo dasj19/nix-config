@@ -124,9 +124,9 @@ in
     xournalpp # Advanced PDF editor.
 
     # Development.
+    bruno # Request debugger.
     dbeaver-bin # Database administration.
     # fontforge-gtk
-    insomnia # Request debugger.
     vscodium # IDE.
   ];
 }
