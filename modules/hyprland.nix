@@ -84,7 +84,7 @@
     baobab # Disc usage analyzer.
     ffmpegthumbnailer # Video thumbnail generator. Used by nemo and nemo-preview.
     foot # Wayland terminal emulator.
-    image-roll # Image viewer for Wayland.
+    loupe # Photo viewer.
     mpv # alternative vide player.
     nemo-preview # File previews for nemo.
     nemo-with-extensions # File manager forked from nautilus with extra features.
@@ -140,12 +140,12 @@
     "application/x-sh" = "alacritty.desktop";
     "application/xml" = "textadept.desktop";
     "application/xhtml+xml" = "firefox-devedition.desktop";
-    "image/bmp" = "com.github.weclaw1.ImageRoll.desktop";
-    "image/gif" = "com.github.weclaw1.ImageRoll.desktop";
-    "image/vnd.microsoft.icon" = "com.github.weclaw1.ImageRoll.desktop";
-    "image/jpeg" = "com.github.weclaw1.ImageRoll.desktop";
-    "image/png" = "com.github.weclaw1.ImageRoll.desktop";
-    "image/webp" = "com.github.weclaw1.ImageRoll.desktop";
+    "image/bmp" = "org.gnome.Loupe.desktop";
+    "image/gif" = "org.gnome.Loupe.desktop";
+    "image/vnd.microsoft.icon" = "org.gnome.Loupe.desktop";
+    "image/jpeg" = "org.gnome.Loupe.desktop";
+    "image/png" = "org.gnome.Loupe.desktop";
+    "image/webp" = "org.gnome.Loupe.desktop";
     "text/css" = "textadept.desktop";
     "text/csv" = "textadept.desktop";
     "text/javascript" = "textadept.desktop";
