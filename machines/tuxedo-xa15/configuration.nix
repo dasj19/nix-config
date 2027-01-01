@@ -121,7 +121,6 @@ in
     xorriso
 
     # Streaming & Recording.
-    mediainfo
     mkvtoolnix
     obs-studio
 
